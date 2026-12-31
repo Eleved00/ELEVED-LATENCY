@@ -1,6 +1,6 @@
 # ELEVED LATENCY
 
-Lightweight DPC and ISR latency test for Windows. It shows which drivers take CPU time, and for how long.
+A deep latency scanner that analyze DPC and ISR at 100% to find all system latencies
 
 ## Screenshot
 
